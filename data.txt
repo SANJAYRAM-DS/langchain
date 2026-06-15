@@ -1,0 +1,1 @@
+LangChain is an open-source framework used to build applications with Large Language Models (LLMs) like OpenAI, Anthropic, and Google Gemini. It serves as the "connective plumbing," giving AI models the ability to remember past conversations, search through external data sources (like PDFs or databases), and take real-world actions
