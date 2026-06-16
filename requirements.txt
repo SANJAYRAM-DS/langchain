@@ -1,3 +1,7 @@
 langchain-core
 langchain-groq
 python-dotenv
+langchain-huggingface
+langchain_community
+sentence-transformers
+faiss-cpu
